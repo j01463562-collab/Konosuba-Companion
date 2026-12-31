@@ -1,0 +1,17 @@
+{
+  "version": "3.2.0",
+  "name": "KonoSuba Companion",
+  "identifier": "konosuba_companion",
+  "author": "made with the Living World Creation Kit",
+  "github": "",
+  "homepage": "",
+  "description": "Portraits, maps, story timeline, quests, news, achievements and music for the KonoSuba world card.",
+  "permissions": [
+    "interceptor",
+    "generation",
+    "chat_mutation"
+  ],
+  "entry_frontend": "dist/frontend.js",
+  "entry_backend": "dist/backend.js",
+  "frontend_assets_dir": "."
+}
